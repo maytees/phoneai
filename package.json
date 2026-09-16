@@ -1,0 +1,15 @@
+{
+  "name": "phoneai",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "node-global-key-listener": "^0.3.0"
+  }
+}
