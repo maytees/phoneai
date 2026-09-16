@@ -7,6 +7,10 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 APP="$SCRIPT_DIR/screentime-tracker.app"
 PLIST="$HOME/Library/LaunchAgents/com.phoneai.plist"
 
+# Create app bundle structure
+mkdir -p "$APP/Contents/MacOS"
+mkdir -p "$APP/Contents/Resources"
+
 # Compile
 swiftc "$SCRIPT_DIR/phoneai.swift" \
   -o "$APP/Contents/MacOS/screentime-tracker"
