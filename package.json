@@ -1,15 +1,39 @@
 {
   "name": "phoneai",
-  "module": "index.ts",
-  "type": "module",
+  "productName": "phoneai",
+  "version": "0.2.0",
+  "description": "Hidden screen assistant: double-tap Shift to send your screen to an AI model.",
   "private": true,
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "dev": "bun scripts/build.ts && electron .",
+    "start": "electron .",
+    "preview": "bun --hot scripts/preview.ts",
+    "package": "bun scripts/build.ts && bun scripts/package.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/renderer",
+    "test": "bun test"
+  },
   "devDependencies": {
-    "@types/bun": "latest"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
-  },
-  "dependencies": {
-    "node-global-key-listener": "^0.3.0"
+    "@ai-sdk/anthropic": "^4.0.115",
+    "@ai-sdk/google": "^4.0.133",
+    "@ai-sdk/openai": "^4.0.130",
+    "@base-ui/react": "^1.9.0",
+    "@electron/packager": "^20.3.1",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "ai": "^7.1.1",
+    "bun-plugin-tailwind": "^0.1.2",
+    "electron": "45.6.1",
+    "motion": "^15.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sugar-high": "^2.7.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
   }
 }

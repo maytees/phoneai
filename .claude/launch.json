@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "overlay-preview",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["--hot", "scripts/preview.ts"],
+      "port": 4590
+    }
+  ]
+}

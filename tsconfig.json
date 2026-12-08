@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     // Environment setup & latest features
-    "lib": ["ESNext"],
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
     "target": "ESNext",
     "module": "Preserve",
     "moduleDetection": "force",
@@ -14,6 +14,12 @@
     "verbatimModuleSyntax": true,
     "noEmit": true,
 
+    // Renderer imports (Stealth UI components live under src/renderer)
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/renderer/*"]
+    },
+
     // Best practices
     "strict": true,
     "skipLibCheck": true,
@@ -25,5 +31,8 @@
     "noUnusedLocals": false,
     "noUnusedParameters": false,
     "noPropertyAccessFromIndexSignature": false
-  }
+  },
+  // The overlay has its own project (src/renderer/tsconfig.json): the Stealth UI files it copies in
+  // aren't written for noUncheckedIndexedAccess.
+  "include": ["src/main", "src/preload", "src/shared", "scripts", "test"]
 }

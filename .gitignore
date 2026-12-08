@@ -37,4 +37,10 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 phoneai
 screentime-tracker
 screentime-tracker.app/
-bun.lock
+
+# phoneai build output (dist and out are covered above)
+build/
+phoneai.app/
+
+# Claude Code local permissions
+.claude/settings.local.json
